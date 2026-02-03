@@ -1,0 +1,183 @@
+﻿<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TinyWorld Summarization</title>
+  <meta name="description" content="Offline, ultra-lightweight summarization workspace." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-gradient" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">TW</div>
+      <div class="brand-text">
+        <div class="brand-title">TinyWorld</div>
+        <div class="brand-sub">Offline Summarization</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <button class="nav-link" data-view="landing">Landing</button>
+      <button class="nav-link" data-view="workspace">Workspace</button>
+      <button class="nav-link" data-view="settings">Settings</button>
+    </nav>
+    <div class="actions">
+      <button class="btn ghost" id="themeToggle" aria-label="Toggle theme">Theme</button>
+      <button class="btn primary" data-view="workspace">Start Summarizing</button>
+    </div>
+  </header>
+
+  <main class="view">
+    <section id="landing" class="panel view-section active" aria-labelledby="landing-title">
+      <div class="hero">
+        <div class="hero-copy">
+          <h1 id="landing-title">Summarization built for low-power, offline systems.</h1>
+          <p class="muted">Antigravity Vibe Coding: smart routing, minimal compute, real-time clarity. No cloud. No latency spikes. Just clean, local performance.</p>
+          <div class="cta">
+            <div class="cta-input">
+              <input id="ctaText" type="text" placeholder="Paste a document to summarize" aria-label="Paste text" />
+              <button class="btn primary" id="ctaGo">Summarize</button>
+            </div>
+            <div class="cta-note">Runs fully offline. Optimized for CPU-only devices.</div>
+          </div>
+        </div>
+        <div class="hero-card glass">
+          <div class="stat">
+            <div class="stat-value">0.12s</div>
+            <div class="stat-label">Average latency</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">10 MB</div>
+            <div class="stat-label">Total system size</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">100%</div>
+            <div class="stat-label">Offline ready</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="features">
+        <div class="card">
+          <h3>Hybrid Intelligence</h3>
+          <p>Routes easy inputs to fast heuristics and reserves compute for complex cases.</p>
+        </div>
+        <div class="card">
+          <h3>Readable by Design</h3>
+          <p>Three modes tuned for crisp briefs, balanced context, or detailed analysis.</p>
+        </div>
+        <div class="card">
+          <h3>Local-First</h3>
+          <p>No network calls. No CDN. Everything runs from your machine.</p>
+        </div>
+      </div>
+
+      <div class="stats card">
+        <div>
+          <div class="stat-value">8-14x</div>
+          <div class="stat-label">Faster than pure neural</div>
+        </div>
+        <div>
+          <div class="stat-value">90%+</div>
+          <div class="stat-label">Weighted accuracy target</div>
+        </div>
+        <div>
+          <div class="stat-value">< 2s</div>
+          <div class="stat-label">Worst-case latency cap</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="workspace" class="panel view-section" aria-labelledby="workspace-title">
+      <div class="panel-header">
+        <h2 id="workspace-title">Workspace</h2>
+        <div class="status" id="status">Idle</div>
+      </div>
+
+      <div class="workspace-grid">
+        <div class="card input-card">
+          <label for="inputText" class="label">Input</label>
+          <textarea id="inputText" rows="10" placeholder="Paste your article, notes, or transcript" aria-label="Input text"></textarea>
+          <div class="input-meta">
+            <span id="charCount">0 chars</span>
+            <span id="tokenCount">0 tokens</span>
+          </div>
+          <div class="mode-row">
+            <div class="mode-selector" role="radiogroup" aria-label="Summary mode">
+              <button class="mode active" data-mode="precise">Precise</button>
+              <button class="mode" data-mode="normal">Normal</button>
+              <button class="mode" data-mode="detailed">Detailed</button>
+            </div>
+            <button class="btn primary" id="runButton">Summarize</button>
+          </div>
+        </div>
+
+        <div class="card output-card">
+          <div class="output-header">
+            <h3>Summary</h3>
+            <div class="output-actions">
+              <button class="btn ghost" id="copyBtn">Copy</button>
+              <button class="btn ghost" id="downloadTxt">Download TXT</button>
+              <button class="btn ghost" id="downloadPdf">Download PDF</button>
+            </div>
+          </div>
+          <div id="outputArea" class="output"></div>
+          <div class="meta-row">
+            <span id="pathBadge" class="badge">path: -</span>
+            <span id="latencyBadge" class="badge">latency: -</span>
+            <span id="confidenceBadge" class="badge">confidence: -</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="sidebar card" id="detailSidebar" aria-label="Section navigation">
+        <h4>Sections</h4>
+        <div id="sectionLinks" class="section-links"></div>
+      </aside>
+    </section>
+
+    <section id="settings" class="panel view-section" aria-labelledby="settings-title">
+      <div class="panel-header">
+        <h2 id="settings-title">Settings</h2>
+      </div>
+      <div class="settings-grid">
+        <div class="card">
+          <h3>Summary Preferences</h3>
+          <label class="toggle">
+            <input type="checkbox" id="prefHeadings" checked />
+            <span>Prefer section-aware summaries</span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" id="prefHighlights" checked />
+            <span>Highlight key phrases</span>
+          </label>
+        </div>
+        <div class="card">
+          <h3>Performance</h3>
+          <label class="toggle">
+            <input type="checkbox" id="perfMode" />
+            <span>Accurate mode (slower)</span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" id="cacheMode" checked />
+            <span>Enable offline cache</span>
+          </label>
+        </div>
+        <div class="card">
+          <h3>Theme</h3>
+          <div class="theme-row">
+            <button class="btn ghost" data-theme="dark">Dark</button>
+            <button class="btn ghost" data-theme="light">Light</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
