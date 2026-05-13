@@ -1,0 +1,66 @@
+{
+  "E:\\Codex AI\\examples\\demo.py": {
+    "mtime": 1770109647.1016476,
+    "hash": "c3ee0aaf33c7c9cd3308e4bb55395b7e"
+  },
+  "E:\\Codex AI\\tinyworld\\cli.py": {
+    "mtime": 1770110563.1311731,
+    "hash": "8a78c3309d1bb38abfdfc98e22d9833c"
+  },
+  "E:\\Codex AI\\tinyworld\\config.py": {
+    "mtime": 1770109647.0873873,
+    "hash": "6aed1a41042ddee1a54b7ae4dd7a0eba"
+  },
+  "E:\\Codex AI\\tinyworld\\fastpath.py": {
+    "mtime": 1770109647.0943878,
+    "hash": "6522f0265bddf8f6ac1353364ffe0d05"
+  },
+  "E:\\Codex AI\\tinyworld\\heuristic.py": {
+    "mtime": 1770113610.6099696,
+    "hash": "f3db667a013322d99d245aaa159e3c26"
+  },
+  "E:\\Codex AI\\tinyworld\\input_ingestion.py": {
+    "mtime": 1770109647.0900877,
+    "hash": "e3d807467bb3f53fce7db4258e5df563"
+  },
+  "E:\\Codex AI\\tinyworld\\neural_stub.py": {
+    "mtime": 1770109647.097194,
+    "hash": "32058d63fdf7a6b1cbe825e8e1b0c98e"
+  },
+  "E:\\Codex AI\\tinyworld\\preprocess.py": {
+    "mtime": 1770109647.0916896,
+    "hash": "4ec1beac41110e2ab3b73f79dc59bc26"
+  },
+  "E:\\Codex AI\\tinyworld\\routing.py": {
+    "mtime": 1770109647.0933106,
+    "hash": "f271309fef09e8e011e684fd94e974ce"
+  },
+  "E:\\Codex AI\\tinyworld\\summarizer.py": {
+    "mtime": 1770113616.2280202,
+    "hash": "09a0a1e53deab198638948db8b3be76e"
+  },
+  "E:\\Codex AI\\tinyworld\\webapp.py": {
+    "mtime": 1770111422.106928,
+    "hash": "58339e5f0c49b8041579302e10bf5cda"
+  },
+  "E:\\Codex AI\\tinyworld\\__init__.py": {
+    "mtime": 1770109647.0862963,
+    "hash": "dcb7b19e50cb2f5ce25955853dcf3d96"
+  },
+  "E:\\Codex AI\\web\\app.js": {
+    "mtime": 1770113629.0723653,
+    "hash": "7d634a5e54722eb0f60260b574cd46d5"
+  },
+  "E:\\Codex AI\\README.md": {
+    "mtime": 1770110583.9141233,
+    "hash": "a18e47fc6c9cba3be5985832fcd68bd1"
+  },
+  "E:\\Codex AI\\data\\common_5k.txt": {
+    "mtime": 1770109647.1016476,
+    "hash": "73886430e699513a219304f37623ec6e"
+  },
+  "E:\\Codex AI\\web\\index.html": {
+    "mtime": 1770110534.1514435,
+    "hash": "e3a0e664806ace5dc47ad23b9fb99985"
+  }
+}

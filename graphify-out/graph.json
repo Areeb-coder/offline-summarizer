@@ -1,0 +1,2955 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "demo.py",
+      "file_type": "code",
+      "source_file": "examples/demo.py",
+      "source_location": "L1",
+      "id": "examples_demo_py",
+      "community": 1,
+      "norm_label": "demo.py"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "examples/demo.py",
+      "source_location": "L6",
+      "id": "examples_demo_main",
+      "community": 1,
+      "norm_label": "main()"
+    },
+    {
+      "label": "Demo for TinyWorld summarization.",
+      "file_type": "rationale",
+      "source_file": "examples/demo.py",
+      "source_location": "L1",
+      "id": "examples_demo_rationale_1",
+      "community": 1,
+      "norm_label": "demo for tinyworld summarization."
+    },
+    {
+      "label": "cli.py",
+      "file_type": "code",
+      "source_file": "tinyworld/cli.py",
+      "source_location": "L1",
+      "id": "tinyworld_cli_py",
+      "community": 3,
+      "norm_label": "cli.py"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "tinyworld/cli.py",
+      "source_location": "L8",
+      "id": "tinyworld_cli_main",
+      "community": 3,
+      "norm_label": "main()"
+    },
+    {
+      "label": "CLI entry for TinyWorld summarization.",
+      "file_type": "rationale",
+      "source_file": "tinyworld/cli.py",
+      "source_location": "L1",
+      "id": "tinyworld_cli_rationale_1",
+      "community": 3,
+      "norm_label": "cli entry for tinyworld summarization."
+    },
+    {
+      "label": "config.py",
+      "file_type": "code",
+      "source_file": "tinyworld/config.py",
+      "source_location": "L1",
+      "id": "tinyworld_config_py",
+      "community": 10,
+      "norm_label": "config.py"
+    },
+    {
+      "label": "Configuration defaults for TinyWorld summarization.",
+      "file_type": "rationale",
+      "source_file": "tinyworld/config.py",
+      "source_location": "L1",
+      "id": "tinyworld_config_rationale_1",
+      "community": 10,
+      "norm_label": "configuration defaults for tinyworld summarization."
+    },
+    {
+      "label": "fastpath.py",
+      "file_type": "code",
+      "source_file": "tinyworld/fastpath.py",
+      "source_location": "L1",
+      "id": "tinyworld_fastpath_py",
+      "community": 3,
+      "norm_label": "fastpath.py"
+    },
+    {
+      "label": "FastPath",
+      "file_type": "code",
+      "source_file": "tinyworld/fastpath.py",
+      "source_location": "L7",
+      "id": "tinyworld_fastpath_fastpath",
+      "community": 1,
+      "norm_label": "fastpath"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "tinyworld/fastpath.py",
+      "source_location": "L8",
+      "id": "tinyworld_fastpath_fastpath_init",
+      "community": 1,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".summarize()",
+      "file_type": "code",
+      "source_file": "tinyworld/fastpath.py",
+      "source_location": "L16",
+      "id": "tinyworld_fastpath_fastpath_summarize",
+      "community": 1,
+      "norm_label": ".summarize()"
+    },
+    {
+      "label": "Fast-path components: dictionary + template hooks.",
+      "file_type": "rationale",
+      "source_file": "tinyworld/fastpath.py",
+      "source_location": "L1",
+      "id": "tinyworld_fastpath_rationale_1",
+      "community": 3,
+      "norm_label": "fast-path components: dictionary + template hooks."
+    },
+    {
+      "label": "heuristic.py",
+      "file_type": "code",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L1",
+      "id": "tinyworld_heuristic_py",
+      "community": 2,
+      "norm_label": "heuristic.py"
+    },
+    {
+      "label": "split_sentences()",
+      "file_type": "code",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L8",
+      "id": "tinyworld_heuristic_split_sentences",
+      "community": 2,
+      "norm_label": "split_sentences()"
+    },
+    {
+      "label": "summarize()",
+      "file_type": "code",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L13",
+      "id": "tinyworld_heuristic_summarize",
+      "community": 2,
+      "norm_label": "summarize()"
+    },
+    {
+      "label": "_truncate()",
+      "file_type": "code",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L20",
+      "id": "tinyworld_heuristic_truncate",
+      "community": 2,
+      "norm_label": "_truncate()"
+    },
+    {
+      "label": "_is_heading()",
+      "file_type": "code",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L26",
+      "id": "tinyworld_heuristic_is_heading",
+      "community": 2,
+      "norm_label": "_is_heading()"
+    },
+    {
+      "label": "_tokenize_words()",
+      "file_type": "code",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L40",
+      "id": "tinyworld_heuristic_tokenize_words",
+      "community": 2,
+      "norm_label": "_tokenize_words()"
+    },
+    {
+      "label": "_split_paragraphs()",
+      "file_type": "code",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L44",
+      "id": "tinyworld_heuristic_split_paragraphs",
+      "community": 2,
+      "norm_label": "_split_paragraphs()"
+    },
+    {
+      "label": "_sectionize()",
+      "file_type": "code",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L49",
+      "id": "tinyworld_heuristic_sectionize",
+      "community": 2,
+      "norm_label": "_sectionize()"
+    },
+    {
+      "label": "_summarize_by_sections()",
+      "file_type": "code",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L80",
+      "id": "tinyworld_heuristic_summarize_by_sections",
+      "community": 2,
+      "norm_label": "_summarize_by_sections()"
+    },
+    {
+      "label": "select_sentences()",
+      "file_type": "code",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L106",
+      "id": "tinyworld_heuristic_select_sentences",
+      "community": 2,
+      "norm_label": "select_sentences()"
+    },
+    {
+      "label": "extract_sections()",
+      "file_type": "code",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L137",
+      "id": "tinyworld_heuristic_extract_sections",
+      "community": 2,
+      "norm_label": "extract_sections()"
+    },
+    {
+      "label": "select_sentences_mode()",
+      "file_type": "code",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L163",
+      "id": "tinyworld_heuristic_select_sentences_mode",
+      "community": 2,
+      "norm_label": "select_sentences_mode()"
+    },
+    {
+      "label": "join_sentences()",
+      "file_type": "code",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L371",
+      "id": "tinyworld_heuristic_join_sentences",
+      "community": 2,
+      "norm_label": "join_sentences()"
+    },
+    {
+      "label": "_jaccard()",
+      "file_type": "code",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L378",
+      "id": "tinyworld_heuristic_jaccard",
+      "community": 2,
+      "norm_label": "_jaccard()"
+    },
+    {
+      "label": "Extractive heuristic summarizer.",
+      "file_type": "rationale",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L1",
+      "id": "tinyworld_heuristic_rationale_1",
+      "community": 2,
+      "norm_label": "extractive heuristic summarizer."
+    },
+    {
+      "label": "input_ingestion.py",
+      "file_type": "code",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L1",
+      "id": "tinyworld_input_ingestion_py",
+      "community": 4,
+      "norm_label": "input_ingestion.py"
+    },
+    {
+      "label": "ValidationError",
+      "file_type": "code",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L12",
+      "id": "tinyworld_input_ingestion_validationerror",
+      "community": 4,
+      "norm_label": "validationerror"
+    },
+    {
+      "label": "Exception",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "exception",
+      "community": 4,
+      "norm_label": "exception"
+    },
+    {
+      "label": "NormalizedInput",
+      "file_type": "code",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L17",
+      "id": "tinyworld_input_ingestion_normalizedinput",
+      "community": 4,
+      "norm_label": "normalizedinput"
+    },
+    {
+      "label": "InputIngestionLayer",
+      "file_type": "code",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L26",
+      "id": "tinyworld_input_ingestion_inputingestionlayer",
+      "community": 4,
+      "norm_label": "inputingestionlayer"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L31",
+      "id": "tinyworld_input_ingestion_inputingestionlayer_init",
+      "community": 4,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".ingest()",
+      "file_type": "code",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L38",
+      "id": "tinyworld_input_ingestion_inputingestionlayer_ingest",
+      "community": 4,
+      "norm_label": ".ingest()"
+    },
+    {
+      "label": "._ingest_text()",
+      "file_type": "code",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L50",
+      "id": "tinyworld_input_ingestion_inputingestionlayer_ingest_text",
+      "community": 4,
+      "norm_label": "._ingest_text()"
+    },
+    {
+      "label": "._decode_bytes()",
+      "file_type": "code",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L82",
+      "id": "tinyworld_input_ingestion_inputingestionlayer_decode_bytes",
+      "community": 4,
+      "norm_label": "._decode_bytes()"
+    },
+    {
+      "label": "._contains_malicious_patterns()",
+      "file_type": "code",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L90",
+      "id": "tinyworld_input_ingestion_inputingestionlayer_contains_malicious_patterns",
+      "community": 4,
+      "norm_label": "._contains_malicious_patterns()"
+    },
+    {
+      "label": "._remove_control_chars()",
+      "file_type": "code",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L112",
+      "id": "tinyworld_input_ingestion_inputingestionlayer_remove_control_chars",
+      "community": 4,
+      "norm_label": "._remove_control_chars()"
+    },
+    {
+      "label": "._normalize_whitespace()",
+      "file_type": "code",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L118",
+      "id": "tinyworld_input_ingestion_inputingestionlayer_normalize_whitespace",
+      "community": 4,
+      "norm_label": "._normalize_whitespace()"
+    },
+    {
+      "label": "Input ingestion with validation and normalization.",
+      "file_type": "rationale",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L1",
+      "id": "tinyworld_input_ingestion_rationale_1",
+      "community": 4,
+      "norm_label": "input ingestion with validation and normalization."
+    },
+    {
+      "label": "neural_stub.py",
+      "file_type": "code",
+      "source_file": "tinyworld/neural_stub.py",
+      "source_location": "L1",
+      "id": "tinyworld_neural_stub_py",
+      "community": 7,
+      "norm_label": "neural_stub.py"
+    },
+    {
+      "label": "NeuralOutput",
+      "file_type": "code",
+      "source_file": "tinyworld/neural_stub.py",
+      "source_location": "L7",
+      "id": "tinyworld_neural_stub_neuraloutput",
+      "community": 7,
+      "norm_label": "neuraloutput"
+    },
+    {
+      "label": "NeuralSummarizer",
+      "file_type": "code",
+      "source_file": "tinyworld/neural_stub.py",
+      "source_location": "L12",
+      "id": "tinyworld_neural_stub_neuralsummarizer",
+      "community": 7,
+      "norm_label": "neuralsummarizer"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "tinyworld/neural_stub.py",
+      "source_location": "L13",
+      "id": "tinyworld_neural_stub_neuralsummarizer_init",
+      "community": 7,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".summarize()",
+      "file_type": "code",
+      "source_file": "tinyworld/neural_stub.py",
+      "source_location": "L16",
+      "id": "tinyworld_neural_stub_neuralsummarizer_summarize",
+      "community": 7,
+      "norm_label": ".summarize()"
+    },
+    {
+      "label": "Neural model stub for future integration.",
+      "file_type": "rationale",
+      "source_file": "tinyworld/neural_stub.py",
+      "source_location": "L1",
+      "id": "tinyworld_neural_stub_rationale_1",
+      "community": 7,
+      "norm_label": "neural model stub for future integration."
+    },
+    {
+      "label": "preprocess.py",
+      "file_type": "code",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L1",
+      "id": "tinyworld_preprocess_py",
+      "community": 1,
+      "norm_label": "preprocess.py"
+    },
+    {
+      "label": "LanguageDetector",
+      "file_type": "code",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L7",
+      "id": "tinyworld_preprocess_languagedetector",
+      "community": 1,
+      "norm_label": "languagedetector"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L8",
+      "id": "tinyworld_preprocess_languagedetector_init",
+      "community": 1,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".detect()",
+      "file_type": "code",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L11",
+      "id": "tinyworld_preprocess_languagedetector_detect",
+      "community": 1,
+      "norm_label": ".detect()"
+    },
+    {
+      "label": "ComplexityScorer",
+      "file_type": "code",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L19",
+      "id": "tinyworld_preprocess_complexityscorer",
+      "community": 1,
+      "norm_label": "complexityscorer"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L20",
+      "id": "tinyworld_preprocess_complexityscorer_init",
+      "community": 1,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".score()",
+      "file_type": "code",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L46",
+      "id": "tinyworld_preprocess_complexityscorer_score",
+      "community": 1,
+      "norm_label": ".score()"
+    },
+    {
+      "label": "._compute_syntactic_complexity()",
+      "file_type": "code",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L77",
+      "id": "tinyworld_preprocess_complexityscorer_compute_syntactic_complexity",
+      "community": 1,
+      "norm_label": "._compute_syntactic_complexity()"
+    },
+    {
+      "label": "._compute_punctuation_density()",
+      "file_type": "code",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L91",
+      "id": "tinyworld_preprocess_complexityscorer_compute_punctuation_density",
+      "community": 1,
+      "norm_label": "._compute_punctuation_density()"
+    },
+    {
+      "label": "simple_tokenize()",
+      "file_type": "code",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L98",
+      "id": "tinyworld_preprocess_simple_tokenize",
+      "community": 1,
+      "norm_label": "simple_tokenize()"
+    },
+    {
+      "label": "load_common_vocab()",
+      "file_type": "code",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L102",
+      "id": "tinyworld_preprocess_load_common_vocab",
+      "community": 1,
+      "norm_label": "load_common_vocab()"
+    },
+    {
+      "label": "Preprocessing: light language detection, tokenization, and complexity scoring.",
+      "file_type": "rationale",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L1",
+      "id": "tinyworld_preprocess_rationale_1",
+      "community": 1,
+      "norm_label": "preprocessing: light language detection, tokenization, and complexity scoring."
+    },
+    {
+      "label": "routing.py",
+      "file_type": "code",
+      "source_file": "tinyworld/routing.py",
+      "source_location": "L1",
+      "id": "tinyworld_routing_py",
+      "community": 3,
+      "norm_label": "routing.py"
+    },
+    {
+      "label": "RouteDecision",
+      "file_type": "code",
+      "source_file": "tinyworld/routing.py",
+      "source_location": "L9",
+      "id": "tinyworld_routing_routedecision",
+      "community": 3,
+      "norm_label": "routedecision"
+    },
+    {
+      "label": "decide_route()",
+      "file_type": "code",
+      "source_file": "tinyworld/routing.py",
+      "source_location": "L15",
+      "id": "tinyworld_routing_decide_route",
+      "community": 3,
+      "norm_label": "decide_route()"
+    },
+    {
+      "label": "Routing logic for TinyWorld summarization.",
+      "file_type": "rationale",
+      "source_file": "tinyworld/routing.py",
+      "source_location": "L1",
+      "id": "tinyworld_routing_rationale_1",
+      "community": 3,
+      "norm_label": "routing logic for tinyworld summarization."
+    },
+    {
+      "label": "summarizer.py",
+      "file_type": "code",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L1",
+      "id": "tinyworld_summarizer_py",
+      "community": 3,
+      "norm_label": "summarizer.py"
+    },
+    {
+      "label": "TinyWorldSummarizer",
+      "file_type": "code",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L19",
+      "id": "tinyworld_summarizer_tinyworldsummarizer",
+      "community": 1,
+      "norm_label": "tinyworldsummarizer"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L20",
+      "id": "tinyworld_summarizer_tinyworldsummarizer_init",
+      "community": 1,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".summarize()",
+      "file_type": "code",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L28",
+      "id": "tinyworld_summarizer_tinyworldsummarizer_summarize",
+      "community": 2,
+      "norm_label": ".summarize()"
+    },
+    {
+      "label": "High-level summarization pipeline.",
+      "file_type": "rationale",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L1",
+      "id": "tinyworld_summarizer_rationale_1",
+      "community": 3,
+      "norm_label": "high-level summarization pipeline."
+    },
+    {
+      "label": "webapp.py",
+      "file_type": "code",
+      "source_file": "tinyworld/webapp.py",
+      "source_location": "L1",
+      "id": "tinyworld_webapp_py",
+      "community": 6,
+      "norm_label": "webapp.py"
+    },
+    {
+      "label": "Handler",
+      "file_type": "code",
+      "source_file": "tinyworld/webapp.py",
+      "source_location": "L13",
+      "id": "tinyworld_webapp_handler",
+      "community": 6,
+      "norm_label": "handler"
+    },
+    {
+      "label": "SimpleHTTPRequestHandler",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "simplehttprequesthandler",
+      "community": 6,
+      "norm_label": "simplehttprequesthandler"
+    },
+    {
+      "label": ".do_POST()",
+      "file_type": "code",
+      "source_file": "tinyworld/webapp.py",
+      "source_location": "L16",
+      "id": "tinyworld_webapp_handler_do_post",
+      "community": 6,
+      "norm_label": ".do_post()"
+    },
+    {
+      "label": ".log_message()",
+      "file_type": "code",
+      "source_file": "tinyworld/webapp.py",
+      "source_location": "L50",
+      "id": "tinyworld_webapp_handler_log_message",
+      "community": 6,
+      "norm_label": ".log_message()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "tinyworld/webapp.py",
+      "source_location": "L54",
+      "id": "tinyworld_webapp_main",
+      "community": 6,
+      "norm_label": "main()"
+    },
+    {
+      "label": "Local web server for TinyWorld UI + API (offline).",
+      "file_type": "rationale",
+      "source_file": "tinyworld/webapp.py",
+      "source_location": "L1",
+      "id": "tinyworld_webapp_rationale_1",
+      "community": 6,
+      "norm_label": "local web server for tinyworld ui + api (offline)."
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "tinyworld/__init__.py",
+      "source_location": "L1",
+      "id": "tinyworld_init_py",
+      "community": 3,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "TinyWorld summarization package.",
+      "file_type": "rationale",
+      "source_file": "tinyworld/__init__.py",
+      "source_location": "L1",
+      "id": "tinyworld_init_rationale_1",
+      "community": 3,
+      "norm_label": "tinyworld summarization package."
+    },
+    {
+      "label": "app.js",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L1",
+      "id": "web_app_js",
+      "community": 0,
+      "norm_label": "app.js"
+    },
+    {
+      "label": "$()",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L1",
+      "id": "web_app",
+      "community": 8,
+      "norm_label": "$()"
+    },
+    {
+      "label": "views",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L4",
+      "id": "web_app_views",
+      "community": 0,
+      "norm_label": "views"
+    },
+    {
+      "label": "navLinks",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L5",
+      "id": "web_app_navlinks",
+      "community": 0,
+      "norm_label": "navlinks"
+    },
+    {
+      "label": "showView()",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L7",
+      "id": "web_app_showview",
+      "community": 8,
+      "norm_label": "showview()"
+    },
+    {
+      "label": "themeToggle",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L18",
+      "id": "web_app_themetoggle",
+      "community": 0,
+      "norm_label": "themetoggle"
+    },
+    {
+      "label": "themeButtons",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L19",
+      "id": "web_app_themebuttons",
+      "community": 0,
+      "norm_label": "themebuttons"
+    },
+    {
+      "label": "setTheme()",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L21",
+      "id": "web_app_settheme",
+      "community": 0,
+      "norm_label": "settheme()"
+    },
+    {
+      "label": "inputText",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L36",
+      "id": "web_app_inputtext",
+      "community": 0,
+      "norm_label": "inputtext"
+    },
+    {
+      "label": "charCount",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L37",
+      "id": "web_app_charcount",
+      "community": 0,
+      "norm_label": "charcount"
+    },
+    {
+      "label": "tokenCount",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L38",
+      "id": "web_app_tokencount",
+      "community": 0,
+      "norm_label": "tokencount"
+    },
+    {
+      "label": "runButton",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L39",
+      "id": "web_app_runbutton",
+      "community": 0,
+      "norm_label": "runbutton"
+    },
+    {
+      "label": "outputArea",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L40",
+      "id": "web_app_outputarea",
+      "community": 0,
+      "norm_label": "outputarea"
+    },
+    {
+      "label": "status",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L41",
+      "id": "web_app_status",
+      "community": 0,
+      "norm_label": "status"
+    },
+    {
+      "label": "modeButtons",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L42",
+      "id": "web_app_modebuttons",
+      "community": 0,
+      "norm_label": "modebuttons"
+    },
+    {
+      "label": "pathBadge",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L43",
+      "id": "web_app_pathbadge",
+      "community": 0,
+      "norm_label": "pathbadge"
+    },
+    {
+      "label": "latencyBadge",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L44",
+      "id": "web_app_latencybadge",
+      "community": 0,
+      "norm_label": "latencybadge"
+    },
+    {
+      "label": "confidenceBadge",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L45",
+      "id": "web_app_confidencebadge",
+      "community": 0,
+      "norm_label": "confidencebadge"
+    },
+    {
+      "label": "toast",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L46",
+      "id": "web_app_toast",
+      "community": 0,
+      "norm_label": "toast"
+    },
+    {
+      "label": "sectionLinks",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L47",
+      "id": "web_app_sectionlinks",
+      "community": 0,
+      "norm_label": "sectionlinks"
+    },
+    {
+      "label": "detailSidebar",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L48",
+      "id": "web_app_detailsidebar",
+      "community": 0,
+      "norm_label": "detailsidebar"
+    },
+    {
+      "label": "copyBtn",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L50",
+      "id": "web_app_copybtn",
+      "community": 0,
+      "norm_label": "copybtn"
+    },
+    {
+      "label": "downloadTxt",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L51",
+      "id": "web_app_downloadtxt",
+      "community": 0,
+      "norm_label": "downloadtxt"
+    },
+    {
+      "label": "downloadPdf",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L52",
+      "id": "web_app_downloadpdf",
+      "community": 0,
+      "norm_label": "downloadpdf"
+    },
+    {
+      "label": "ctaText",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L54",
+      "id": "web_app_ctatext",
+      "community": 0,
+      "norm_label": "ctatext"
+    },
+    {
+      "label": "ctaGo",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L55",
+      "id": "web_app_ctago",
+      "community": 0,
+      "norm_label": "ctago"
+    },
+    {
+      "label": "cacheMode",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L56",
+      "id": "web_app_cachemode",
+      "community": 0,
+      "norm_label": "cachemode"
+    },
+    {
+      "label": "estimateTokens()",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L63",
+      "id": "web_app_estimatetokens",
+      "community": 9,
+      "norm_label": "estimatetokens()"
+    },
+    {
+      "label": "updateCounts()",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L67",
+      "id": "web_app_updatecounts",
+      "community": 9,
+      "norm_label": "updatecounts()"
+    },
+    {
+      "label": "showToast()",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L83",
+      "id": "web_app_showtoast",
+      "community": 0,
+      "norm_label": "showtoast()"
+    },
+    {
+      "label": "escapeHtml()",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L89",
+      "id": "web_app_escapehtml",
+      "community": 8,
+      "norm_label": "escapehtml()"
+    },
+    {
+      "label": "highlightKeywords()",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L98",
+      "id": "web_app_highlightkeywords",
+      "community": 8,
+      "norm_label": "highlightkeywords()"
+    },
+    {
+      "label": "renderSummary()",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L103",
+      "id": "web_app_rendersummary",
+      "community": 8,
+      "norm_label": "rendersummary()"
+    },
+    {
+      "label": "runSummarize()",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L188",
+      "id": "web_app_runsummarize",
+      "community": 8,
+      "norm_label": "runsummarize()"
+    },
+    {
+      "label": "blob",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L248",
+      "id": "web_app_blob",
+      "community": 0,
+      "norm_label": "blob"
+    },
+    {
+      "label": "url",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L249",
+      "id": "web_app_url",
+      "community": 0,
+      "norm_label": "url"
+    },
+    {
+      "label": "a",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L250",
+      "id": "web_app_a",
+      "community": 0,
+      "norm_label": "a"
+    },
+    {
+      "label": "w",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L258",
+      "id": "web_app_w",
+      "community": 0,
+      "norm_label": "w"
+    },
+    {
+      "label": "safe",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L260",
+      "id": "web_app_safe",
+      "community": 0,
+      "norm_label": "safe"
+    },
+    {
+      "label": "loadCache()",
+      "file_type": "code",
+      "source_file": "web/app.js",
+      "source_location": "L270",
+      "id": "web_app_loadcache",
+      "community": 9,
+      "norm_label": "loadcache()"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_md",
+      "community": 5,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "Goals",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "id": "codex_ai_readme_goals",
+      "community": 5,
+      "norm_label": "goals"
+    },
+    {
+      "label": "Quick Start",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L11",
+      "id": "codex_ai_readme_quick_start",
+      "community": 5,
+      "norm_label": "quick start"
+    },
+    {
+      "label": "code:powershell (python -m examples.demo)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L13",
+      "id": "codex_ai_readme_codeblock_1",
+      "community": 5,
+      "norm_label": "code:powershell (python -m examples.demo)"
+    },
+    {
+      "label": "code:powershell (python -m tinyworld.cli --text \"Your text here\" --max-senten)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L19",
+      "id": "codex_ai_readme_codeblock_2",
+      "community": 5,
+      "norm_label": "code:powershell (python -m tinyworld.cli --text \"your text here\" --max-senten)"
+    },
+    {
+      "label": "code:powershell (python -m tinyworld.webapp)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L25",
+      "id": "codex_ai_readme_codeblock_3",
+      "community": 5,
+      "norm_label": "code:powershell (python -m tinyworld.webapp)"
+    },
+    {
+      "label": "Structure",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L31",
+      "id": "codex_ai_readme_structure",
+      "community": 5,
+      "norm_label": "structure"
+    },
+    {
+      "label": "Notes",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L42",
+      "id": "codex_ai_readme_notes",
+      "community": 5,
+      "norm_label": "notes"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "examples/demo.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "examples_demo_py",
+      "target": "examples_demo_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "examples/demo.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "examples_demo_rationale_1",
+      "target": "examples_demo_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "examples/demo.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "examples_demo_main",
+      "target": "tinyworld_summarizer_tinyworldsummarizer"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/cli.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "tinyworld_cli_py",
+      "target": "tinyworld_summarizer_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/cli.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tinyworld_cli_py",
+      "target": "tinyworld_cli_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/cli.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tinyworld_cli_rationale_1",
+      "target": "tinyworld_cli_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tinyworld/cli.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tinyworld_cli_main",
+      "target": "tinyworld_summarizer_tinyworldsummarizer"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/config.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tinyworld_config_rationale_1",
+      "target": "tinyworld_config_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/fastpath.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tinyworld_fastpath_py",
+      "target": "tinyworld_fastpath_fastpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/fastpath.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tinyworld_fastpath_rationale_1",
+      "target": "tinyworld_fastpath_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_py",
+      "target": "tinyworld_fastpath_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/fastpath.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tinyworld_fastpath_fastpath",
+      "target": "tinyworld_fastpath_fastpath_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/fastpath.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tinyworld_fastpath_fastpath",
+      "target": "tinyworld_fastpath_fastpath_summarize",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L8",
+      "weight": 0.8,
+      "source": "tinyworld_summarizer_tinyworldsummarizer",
+      "target": "tinyworld_fastpath_fastpath",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_tinyworldsummarizer_init",
+      "target": "tinyworld_fastpath_fastpath"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_py",
+      "target": "tinyworld_heuristic_split_sentences",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_py",
+      "target": "tinyworld_heuristic_summarize",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_py",
+      "target": "tinyworld_heuristic_truncate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_py",
+      "target": "tinyworld_heuristic_is_heading",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_py",
+      "target": "tinyworld_heuristic_tokenize_words",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_py",
+      "target": "tinyworld_heuristic_split_paragraphs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_py",
+      "target": "tinyworld_heuristic_sectionize",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_py",
+      "target": "tinyworld_heuristic_summarize_by_sections",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_py",
+      "target": "tinyworld_heuristic_select_sentences",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L137",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_py",
+      "target": "tinyworld_heuristic_extract_sections",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L163",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_py",
+      "target": "tinyworld_heuristic_select_sentences_mode",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L371",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_py",
+      "target": "tinyworld_heuristic_join_sentences",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L378",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_py",
+      "target": "tinyworld_heuristic_jaccard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_rationale_1",
+      "target": "tinyworld_heuristic_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_py",
+      "target": "tinyworld_heuristic_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L94",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_summarize_by_sections",
+      "target": "tinyworld_heuristic_split_sentences",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L107",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_select_sentences",
+      "target": "tinyworld_heuristic_split_sentences",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L164",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_select_sentences_mode",
+      "target": "tinyworld_heuristic_split_sentences",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_summarize",
+      "target": "tinyworld_heuristic_select_sentences",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_summarize",
+      "target": "tinyworld_heuristic_truncate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L375",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_join_sentences",
+      "target": "tinyworld_heuristic_truncate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_sectionize",
+      "target": "tinyworld_heuristic_is_heading",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_summarize_by_sections",
+      "target": "tinyworld_heuristic_is_heading",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L151",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_extract_sections",
+      "target": "tinyworld_heuristic_is_heading",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L117",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_select_sentences",
+      "target": "tinyworld_heuristic_tokenize_words",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L176",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_select_sentences_mode",
+      "target": "tinyworld_heuristic_tokenize_words",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_sectionize",
+      "target": "tinyworld_heuristic_split_paragraphs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L186",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_select_sentences_mode",
+      "target": "tinyworld_heuristic_sectionize",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L113",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_select_sentences",
+      "target": "tinyworld_heuristic_summarize_by_sections",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_tinyworldsummarizer_summarize",
+      "target": "tinyworld_heuristic_select_sentences"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/heuristic.py",
+      "source_location": "L259",
+      "weight": 1.0,
+      "source": "tinyworld_heuristic_select_sentences_mode",
+      "target": "tinyworld_heuristic_jaccard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_tinyworldsummarizer_summarize",
+      "target": "tinyworld_heuristic_select_sentences_mode"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_tinyworldsummarizer_summarize",
+      "target": "tinyworld_heuristic_join_sentences"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_py",
+      "target": "tinyworld_init_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_py",
+      "target": "tinyworld_input_ingestion_validationerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_py",
+      "target": "tinyworld_input_ingestion_normalizedinput",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_py",
+      "target": "tinyworld_input_ingestion_inputingestionlayer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_rationale_1",
+      "target": "tinyworld_input_ingestion_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_py",
+      "target": "tinyworld_input_ingestion_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_validationerror",
+      "target": "exception",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer_ingest",
+      "target": "tinyworld_input_ingestion_validationerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer_ingest_text",
+      "target": "tinyworld_input_ingestion_validationerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer_ingest_text",
+      "target": "tinyworld_input_ingestion_normalizedinput",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer",
+      "target": "tinyworld_input_ingestion_inputingestionlayer_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer",
+      "target": "tinyworld_input_ingestion_inputingestionlayer_ingest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer",
+      "target": "tinyworld_input_ingestion_inputingestionlayer_ingest_text",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer",
+      "target": "tinyworld_input_ingestion_inputingestionlayer_decode_bytes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L90",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer",
+      "target": "tinyworld_input_ingestion_inputingestionlayer_contains_malicious_patterns",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L112",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer",
+      "target": "tinyworld_input_ingestion_inputingestionlayer_remove_control_chars",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer",
+      "target": "tinyworld_input_ingestion_inputingestionlayer_normalize_whitespace",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L5",
+      "weight": 0.8,
+      "source": "tinyworld_summarizer_tinyworldsummarizer",
+      "target": "tinyworld_input_ingestion_inputingestionlayer",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_tinyworldsummarizer_init",
+      "target": "tinyworld_input_ingestion_inputingestionlayer"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer_ingest",
+      "target": "tinyworld_input_ingestion_inputingestionlayer_ingest_text",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer_ingest_text",
+      "target": "tinyworld_input_ingestion_inputingestionlayer_decode_bytes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer_ingest_text",
+      "target": "tinyworld_input_ingestion_inputingestionlayer_contains_malicious_patterns",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer_ingest_text",
+      "target": "tinyworld_input_ingestion_inputingestionlayer_remove_control_chars",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/input_ingestion.py",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "tinyworld_input_ingestion_inputingestionlayer_ingest_text",
+      "target": "tinyworld_input_ingestion_inputingestionlayer_normalize_whitespace",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/neural_stub.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tinyworld_neural_stub_py",
+      "target": "tinyworld_neural_stub_neuraloutput",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/neural_stub.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "tinyworld_neural_stub_py",
+      "target": "tinyworld_neural_stub_neuralsummarizer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/neural_stub.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tinyworld_neural_stub_rationale_1",
+      "target": "tinyworld_neural_stub_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_py",
+      "target": "tinyworld_neural_stub_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/neural_stub.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "tinyworld_neural_stub_neuralsummarizer_summarize",
+      "target": "tinyworld_neural_stub_neuraloutput",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/neural_stub.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "tinyworld_neural_stub_neuralsummarizer",
+      "target": "tinyworld_neural_stub_neuralsummarizer_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/neural_stub.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tinyworld_neural_stub_neuralsummarizer",
+      "target": "tinyworld_neural_stub_neuralsummarizer_summarize",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L15",
+      "weight": 0.8,
+      "source": "tinyworld_summarizer_tinyworldsummarizer",
+      "target": "tinyworld_neural_stub_neuralsummarizer",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_tinyworldsummarizer_init",
+      "target": "tinyworld_neural_stub_neuralsummarizer"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tinyworld_preprocess_py",
+      "target": "tinyworld_preprocess_languagedetector",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "tinyworld_preprocess_py",
+      "target": "tinyworld_preprocess_complexityscorer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "tinyworld_preprocess_py",
+      "target": "tinyworld_preprocess_simple_tokenize",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L102",
+      "weight": 1.0,
+      "source": "tinyworld_preprocess_py",
+      "target": "tinyworld_preprocess_load_common_vocab",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tinyworld_preprocess_rationale_1",
+      "target": "tinyworld_preprocess_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_py",
+      "target": "tinyworld_preprocess_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tinyworld_preprocess_languagedetector",
+      "target": "tinyworld_preprocess_languagedetector_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "tinyworld_preprocess_languagedetector",
+      "target": "tinyworld_preprocess_languagedetector_detect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L6",
+      "weight": 0.8,
+      "source": "tinyworld_summarizer_tinyworldsummarizer",
+      "target": "tinyworld_preprocess_languagedetector",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_tinyworldsummarizer_init",
+      "target": "tinyworld_preprocess_languagedetector"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "tinyworld_preprocess_complexityscorer",
+      "target": "tinyworld_preprocess_complexityscorer_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "tinyworld_preprocess_complexityscorer",
+      "target": "tinyworld_preprocess_complexityscorer_score",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "tinyworld_preprocess_complexityscorer",
+      "target": "tinyworld_preprocess_complexityscorer_compute_syntactic_complexity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "tinyworld_preprocess_complexityscorer",
+      "target": "tinyworld_preprocess_complexityscorer_compute_punctuation_density",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L6",
+      "weight": 0.8,
+      "source": "tinyworld_summarizer_tinyworldsummarizer",
+      "target": "tinyworld_preprocess_complexityscorer",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_tinyworldsummarizer_init",
+      "target": "tinyworld_preprocess_complexityscorer"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "tinyworld_preprocess_complexityscorer_score",
+      "target": "tinyworld_preprocess_complexityscorer_compute_syntactic_complexity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/preprocess.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "tinyworld_preprocess_complexityscorer_score",
+      "target": "tinyworld_preprocess_complexityscorer_compute_punctuation_density",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_tinyworldsummarizer_init",
+      "target": "tinyworld_preprocess_load_common_vocab"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/routing.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "tinyworld_routing_py",
+      "target": "tinyworld_init_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/routing.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tinyworld_routing_py",
+      "target": "tinyworld_routing_routedecision",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/routing.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "tinyworld_routing_py",
+      "target": "tinyworld_routing_decide_route",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/routing.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tinyworld_routing_rationale_1",
+      "target": "tinyworld_routing_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_py",
+      "target": "tinyworld_routing_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/routing.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "tinyworld_routing_decide_route",
+      "target": "tinyworld_routing_routedecision",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_tinyworldsummarizer_summarize",
+      "target": "tinyworld_routing_decide_route"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_py",
+      "target": "tinyworld_init_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_py",
+      "target": "tinyworld_summarizer_tinyworldsummarizer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_rationale_1",
+      "target": "tinyworld_summarizer_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/webapp.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tinyworld_webapp_py",
+      "target": "tinyworld_summarizer_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_tinyworldsummarizer",
+      "target": "tinyworld_summarizer_tinyworldsummarizer_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/summarizer.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "tinyworld_summarizer_tinyworldsummarizer",
+      "target": "tinyworld_summarizer_tinyworldsummarizer_summarize",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "tinyworld/webapp.py",
+      "source_location": "L7",
+      "weight": 0.8,
+      "source": "tinyworld_webapp_handler",
+      "target": "tinyworld_summarizer_tinyworldsummarizer",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/webapp.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "tinyworld_webapp_py",
+      "target": "tinyworld_webapp_handler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/webapp.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "tinyworld_webapp_py",
+      "target": "tinyworld_webapp_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/webapp.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tinyworld_webapp_rationale_1",
+      "target": "tinyworld_webapp_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/webapp.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "tinyworld_webapp_handler",
+      "target": "simplehttprequesthandler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/webapp.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tinyworld_webapp_handler",
+      "target": "tinyworld_webapp_handler_do_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/webapp.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "tinyworld_webapp_handler",
+      "target": "tinyworld_webapp_handler_log_message",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tinyworld/__init__.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tinyworld_init_rationale_1",
+      "target": "tinyworld_init_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_views",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_navlinks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_showview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_themetoggle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_themebuttons",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_settheme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_inputtext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_charcount",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_tokencount",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_runbutton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_outputarea",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_status",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_modebuttons",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_pathbadge",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_latencybadge",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_confidencebadge",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_toast",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_sectionlinks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_detailsidebar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_copybtn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_downloadtxt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_downloadpdf",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_ctatext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_ctago",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_cachemode",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_estimatetokens",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_updatecounts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_showtoast",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_escapehtml",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_highlightkeywords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L103",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_rendersummary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L188",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_runsummarize",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L248",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_blob",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L249",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L250",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_a",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L258",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_w",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L260",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_safe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L270",
+      "weight": 1.0,
+      "source": "web_app_js",
+      "target": "web_app_loadcache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "web_app_showview",
+      "target": "web_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L171",
+      "weight": 1.0,
+      "source": "web_app_rendersummary",
+      "target": "web_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L196",
+      "weight": 1.0,
+      "source": "web_app_runsummarize",
+      "target": "web_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "web_app_updatecounts",
+      "target": "web_app_estimatetokens",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L279",
+      "weight": 1.0,
+      "source": "web_app_loadcache",
+      "target": "web_app_updatecounts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L99",
+      "weight": 1.0,
+      "source": "web_app_highlightkeywords",
+      "target": "web_app_escapehtml",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L173",
+      "weight": 1.0,
+      "source": "web_app_rendersummary",
+      "target": "web_app_highlightkeywords",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L212",
+      "weight": 1.0,
+      "source": "web_app_runsummarize",
+      "target": "web_app_rendersummary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "web/app.js",
+      "source_location": "L282",
+      "weight": 1.0,
+      "source": "web_app_loadcache",
+      "target": "web_app_rendersummary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "codex_ai_readme_goals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "codex_ai_readme_quick_start",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "codex_ai_readme_structure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "codex_ai_readme_notes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "codex_ai_readme_quick_start",
+      "target": "codex_ai_readme_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "codex_ai_readme_quick_start",
+      "target": "codex_ai_readme_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "codex_ai_readme_quick_start",
+      "target": "codex_ai_readme_codeblock_3",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "1faf49791acaddb7e0b39e7d8bc228adbd8465d1"
+}
